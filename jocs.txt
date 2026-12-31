@@ -1,0 +1,6 @@
+Super Mario World;1990;94
+Tetris;1984;90
+Mario Kart 64;1996;83
+Sonic;1991;72
+Pac-Man;1980;88
+Dr. Mario;1990;65
